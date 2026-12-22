@@ -1,0 +1,196 @@
+media:
+  input: gambar
+  output: /gambar
+  extensions: [jpg, jpeg, png, webp]
+content:
+  - name: portofolio
+    label: Portofolio
+    type: file
+    path: konten.json
+    format: json
+    fields:
+      - name: tampilan
+        label: Tampilan (warna dan huruf)
+        type: object
+        fields:
+          - { name: warna_utama, label: Warna utama, type: string, description: "Kode warna, contoh #2438d6 (biru), #0f766e (hijau tua), #14151c (hitam)", pattern: { regex: "^#[0-9a-fA-F]{6}$", message: "Tulis # lalu 6 angka atau huruf, contoh #2438d6" } }
+          - { name: warna_aksen, label: Warna aksen, type: string, description: "Warna label kecil, contoh #ff7657", pattern: { regex: "^#[0-9a-fA-F]{6}$", message: "Tulis # lalu 6 angka atau huruf, contoh #ff7657" } }
+          - name: huruf
+            label: Jenis huruf
+            type: select
+            options:
+              values:
+                - { value: Plus Jakarta Sans, label: Plus Jakarta Sans }
+                - { value: Inter, label: Inter }
+                - { value: Poppins, label: Poppins }
+                - { value: Manrope, label: Manrope }
+                - { value: Work Sans, label: Work Sans }
+                - { value: Source Serif 4, label: Source Serif 4 (berkait) }
+          - name: ukuran_teks
+            label: Ukuran teks isi
+            type: select
+            options:
+              values:
+                - { value: kecil, label: Kecil }
+                - { value: sedang, label: Sedang }
+                - { value: besar, label: Besar }
+          - name: mode
+            label: Mode warna
+            type: select
+            options:
+              values:
+                - { value: ikut-perangkat, label: Ikut perangkat pengunjung }
+                - { value: terang, label: Selalu terang }
+                - { value: gelap, label: Selalu gelap }
+      - name: bagian
+        label: Urutan bagian
+        description: Geser untuk mengubah urutan. Matikan Tampil untuk menyembunyikan.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{nama}" } }
+        fields:
+          - name: nama
+            label: Bagian
+            type: select
+            options:
+              values:
+                - { value: karya, label: Karya }
+                - { value: kecocokan, label: Kecocokan dengan kebutuhan klien }
+                - { value: cara, label: Cara kerja }
+                - { value: kontak, label: Kontak }
+          - { name: tampil, label: Tampil, type: boolean }
+      - name: pembuka
+        label: Bagian pembuka
+        type: object
+        fields:
+          - { name: merek, label: Nama di header, type: string }
+          - { name: nama, label: Nama Anda (di kontak dan judul tab), type: string, required: true }
+          - { name: judul, label: Judul besar, type: string, required: true }
+          - { name: paragraf, label: Paragraf, type: text }
+          - { name: teks_tombol, label: Teks tombol, type: string }
+          - { name: link_tombol, label: Link tombol, type: string, description: "Awali dengan https://" }
+          - { name: alamat_di_gambar, label: Alamat di atas gambar laptop, type: string }
+          - { name: gambar_laptop, label: Gambar layar laptop, type: image }
+          - { name: gambar_hp, label: Gambar layar HP, type: image }
+      - name: karya
+        label: Karya
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{judul}" } }
+        fields:
+          - { name: tampil, label: Tampil, type: boolean, default: true }
+          - { name: judul, label: Judul, type: string, required: true }
+          - { name: status, label: Status, type: string }
+          - { name: sorot, label: Sorot status dengan warna aksen, type: boolean }
+          - { name: ringkasan, label: Ringkasan, type: text }
+          - { name: poin, label: Poin, type: string, list: true, description: "Tulis Label: isi supaya labelnya tebal" }
+          - { name: teknologi, label: Teknologi, type: string }
+          - { name: gambar, label: Screenshot, type: image, description: "Kalau diisi, menggantikan ilustrasi" }
+          - name: visual
+            label: Ilustrasi bila tanpa screenshot
+            type: select
+            options:
+              values:
+                - { value: gambar, label: Tidak ada }
+                - { value: alur-produksi, label: Diagram alur produksi }
+                - { value: ingat-obat, label: Ilustrasi Ingat Obat }
+                - { value: fnb-pos, label: Ilustrasi FnB POS }
+          - { name: keterangan, label: Keterangan gambar, type: string }
+          - name: tata_letak
+            label: Tata letak
+            type: select
+            default: otomatis
+            options:
+              values:
+                - { value: otomatis, label: Otomatis (selang-seling) }
+                - { value: gambar-kanan, label: Gambar di kanan }
+                - { value: gambar-kiri, label: Gambar di kiri }
+                - { value: gambar-lebar, label: Gambar lebar di bawah teks }
+      - name: tambahan
+        label: Bagian tambahan (layout baru)
+        description: Klik tambah untuk membuat bagian baru, lalu pilih tata letaknya.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{judul}" } }
+        fields:
+          - { name: tampil, label: Tampil, type: boolean, default: true }
+          - { name: judul, label: Judul, type: string, required: true }
+          - { name: teks_menu, label: Teks di menu, type: string, description: "Kosongkan kalau tidak perlu muncul di menu" }
+          - name: letak
+            label: Letakkan setelah
+            type: select
+            default: karya
+            options:
+              values:
+                - { value: pembuka, label: Pembuka }
+                - { value: karya, label: Karya }
+                - { value: kecocokan, label: Kecocokan }
+                - { value: cara, label: Cara kerja }
+          - name: tata_letak
+            label: Tata letak
+            type: select
+            default: kartu
+            options:
+              values:
+                - { value: kartu, label: Kartu }
+                - { value: galeri, label: Galeri gambar }
+                - { value: daftar, label: Daftar }
+                - { value: teks-gambar, label: Teks dan gambar }
+                - { value: ajakan, label: Ajakan dengan tombol }
+          - name: latar
+            label: Latar
+            type: select
+            default: putih
+            options:
+              values:
+                - { value: putih, label: Polos }
+                - { value: lembut, label: Lembut }
+                - { value: utama, label: Warna utama }
+          - { name: paragraf, label: Paragraf, type: text }
+          - { name: gambar, label: Gambar, type: image, description: "Hanya untuk tata letak Teks dan gambar" }
+          - { name: teks_tombol, label: Teks tombol, type: string }
+          - { name: link_tombol, label: Link tombol, type: string, description: "Awali dengan https://" }
+          - name: item
+            label: Item
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{judul}" } }
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+              - { name: gambar, label: Gambar, type: image }
+              - { name: link, label: Link, type: string, description: "Awali dengan https://" }
+      - name: kecocokan
+        label: Kecocokan dengan kebutuhan klien
+        type: object
+        fields:
+          - { name: teks_menu, label: Teks di menu, type: string }
+          - { name: judul, label: Judul, type: string }
+          - { name: paragraf, label: Paragraf, type: text }
+          - name: baris
+            label: Baris
+            description: Baris tanpa Sorot otomatis diberi tanda centang
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{fitur}" } }
+            fields:
+              - { name: fitur, label: Fitur, type: string }
+              - { name: isi, label: Penjelasan, type: string }
+              - { name: status, label: Status, type: string }
+              - { name: sorot, label: Sorot, type: boolean }
+      - name: cara
+        label: Cara kerja
+        type: object
+        fields:
+          - { name: judul, label: Judul, type: string }
+          - name: langkah
+            label: Langkah
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{judul}" } }
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+      - name: kontak
+        label: Kontak
+        type: object
+        fields:
+          - { name: judul, label: Judul, type: string }
+          - { name: paragraf, label: Paragraf, type: text }
+          - { name: whatsapp, label: Nomor WhatsApp, type: string, description: "Contoh 081234567890" }
+          - { name: email, label: Email, type: string, description: "Kosongkan untuk menyembunyikan" }
+          - { name: lokasi, label: Lokasi, type: string }

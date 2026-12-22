@@ -1,0 +1,224 @@
+{
+  "tampilan": {
+    "warna_utama": "#2438d6",
+    "warna_aksen": "#ff7657",
+    "huruf": "Plus Jakarta Sans",
+    "ukuran_teks": "sedang",
+    "mode": "ikut-perangkat"
+  },
+  "bagian": [
+    {
+      "nama": "karya",
+      "tampil": true
+    },
+    {
+      "nama": "kecocokan",
+      "tampil": true
+    },
+    {
+      "nama": "cara",
+      "tampil": true
+    },
+    {
+      "nama": "kontak",
+      "tampil": true
+    }
+  ],
+  "pembuka": {
+    "merek": "Kanuraga.id",
+    "nama": "Wawan",
+    "judul": "Aplikasi toko, kasir, dan ERP untuk bisnis di Indonesia",
+    "paragraf": "Saya Wawan, developer Odoo yang juga membangun aplikasi web dan Android. Toko di bawah ini sudah online dan bisa Anda buka sekarang.",
+    "teks_tombol": "Buka onetone-store.id",
+    "link_tombol": "https://onetone-store.id",
+    "alamat_di_gambar": "onetone-store.id",
+    "gambar_laptop": "/gambar/toko-beranda.jpg",
+    "gambar_hp": "/gambar/toko-hp.jpg"
+  },
+  "karya": [
+    {
+      "tampil": true,
+      "judul": "OneTone Store",
+      "status": "Online",
+      "sorot": true,
+      "ringkasan": "Toko online untuk merek sportswear, lengkap dengan dashboard admin dan kasir. Penjualan di web dan di toko memakai satu stok yang sama.",
+      "poin": [
+        "Pembeli: katalog, keranjang, checkout, dan lacak kiriman",
+        "Admin: produk, stok, pesanan, banner, voucher, member, dan laporan",
+        "Kasir: sesi kasir, retur, voucher, dan cetak struk",
+        "Integrasi: pembayaran Xendit dan pengiriman Biteship",
+        "Android: aplikasi pelanggan dengan Flutter, tahap beta"
+      ],
+      "teknologi": "Next.js, TypeScript, MySQL, Flutter",
+      "visual": "gambar",
+      "gambar": "/gambar/toko-katalog.jpg",
+      "keterangan": "Katalog di onetone-store.id, diambil 22 Desember 2026.",
+      "tata_letak": "otomatis"
+    },
+    {
+      "tampil": true,
+      "judul": "Odoo untuk pabrik garmen",
+      "status": "Proyek klien",
+      "sorot": false,
+      "ringkasan": "Modul tambahan Odoo untuk perusahaan garmen dengan banyak perusahaan dalam satu sistem. Isinya mengikuti cara kerja pabrik, termasuk pekerjaan yang dikirim ke makloon.",
+      "poin": [
+        "Persetujuan bertingkat dan permintaan bahan dari produksi",
+        "Work order makloon dan rework",
+        "Laporan barang dalam proses ke Excel dan mutasi stok",
+        "Pemindahan modul dari Odoo 12 ke Odoo 18"
+      ],
+      "teknologi": "Odoo 12 dan 18, Python, PostgreSQL. Nama klien disamarkan.",
+      "visual": "alur-produksi",
+      "gambar": "",
+      "keterangan": "Gambaran alur yang disederhanakan.",
+      "tata_letak": "otomatis"
+    },
+    {
+      "tampil": true,
+      "judul": "Ingat Obat",
+      "status": "MVP, tahap uji",
+      "sorot": false,
+      "ringkasan": "Aplikasi Android pengingat minum obat untuk orang tua dan keluarga yang mendampingi. Hurufnya besar, bahasanya sederhana, dan datanya tersimpan di ponsel.",
+      "poin": [
+        "Alarm harian yang dijadwalkan ulang setelah ponsel menyala kembali",
+        "Pengingat dibacakan dengan suara bahasa Indonesia",
+        "Konfirmasi sudah diminum, tidak yakin, atau ingatkan lagi",
+        "Mode pendamping untuk mengatur jadwal dan melihat riwayat"
+      ],
+      "teknologi": "Kotlin, Jetpack Compose, Room. Bukan alat medis dan tidak menggantikan petunjuk dokter.",
+      "visual": "ingat-obat",
+      "gambar": "",
+      "keterangan": "Ilustrasi dari desain aplikasi, dengan data contoh.",
+      "tata_letak": "otomatis"
+    },
+    {
+      "tampil": true,
+      "judul": "FnB POS",
+      "status": "Dalam pengembangan, pilot Januari 2027",
+      "sorot": false,
+      "ringkasan": "Kasir tablet untuk usaha makanan dan minuman dengan banyak cabang. Kasir dirancang tetap bisa bertransaksi saat internet putus, lalu data disinkronkan saat kembali online.",
+      "poin": [
+        "Pesanan dengan varian, tambahan, dan catatan",
+        "Service charge, PB1, dan pembulatan dihitung otomatis",
+        "Kasir masuk dengan PIN, perangkat didaftarkan per cabang",
+        "Data tiap usaha dipisahkan di tingkat database"
+      ],
+      "teknologi": "Flutter, Supabase, PowerSync",
+      "visual": "fnb-pos",
+      "gambar": "",
+      "keterangan": "Ilustrasi dari desain aplikasi, dengan data contoh.",
+      "tata_letak": "otomatis"
+    }
+  ],
+  "kecocokan": {
+    "teks_menu": "Untuk apotek",
+    "judul": "Yang bisa dipakai untuk aplikasi apotek",
+    "paragraf": "Sebagian besar alur belanja sudah pernah saya bangun. Resep dan konsultasi perlu dirancang dari awal bersama apoteker Anda.",
+    "baris": [
+      {
+        "fitur": "Promosi",
+        "isi": "Banner, voucher, dan member di OneTone",
+        "status": "Built before",
+        "sorot": false
+      },
+      {
+        "fitur": "Order",
+        "isi": "Katalog, keranjang, checkout, dan status pesanan",
+        "status": "Built before",
+        "sorot": false
+      },
+      {
+        "fitur": "Pembayaran",
+        "isi": "Integrasi Xendit, sudah dicoba dari Android di mode uji",
+        "status": "Built before",
+        "sorot": false
+      },
+      {
+        "fitur": "Pengiriman",
+        "isi": "Ongkir, pemesanan kurir, dan pelacakan lewat Biteship",
+        "status": "Built before",
+        "sorot": false
+      },
+      {
+        "fitur": "Stok dan ERP",
+        "isi": "Pengalaman modul stok, pembelian, dan persetujuan di Odoo",
+        "status": "Built before",
+        "sorot": false
+      },
+      {
+        "fitur": "Resep",
+        "isi": "Unggah resep dan pemeriksaan oleh apoteker",
+        "status": "Designed for you",
+        "sorot": true
+      },
+      {
+        "fitur": "Konsultasi",
+        "isi": "Percakapan pelanggan dengan apoteker",
+        "status": "Designed for you",
+        "sorot": true
+      }
+    ]
+  },
+  "cara": {
+    "judul": "Mulai kecil, lalu dicoba langsung",
+    "langkah": [
+      {
+        "judul": "Dengarkan kebutuhan",
+        "isi": "Kita petakan alur kerja hari ini dan masalah yang paling mengganggu."
+      },
+      {
+        "judul": "Sepakati versi pertama",
+        "isi": "Fitur wajib, biaya, dan jadwal ditulis sebelum pengerjaan dimulai."
+      },
+      {
+        "judul": "Bangun dan uji",
+        "isi": "Anda mencoba hasilnya di ponsel sendiri selama pengerjaan."
+      },
+      {
+        "judul": "Rilis dan dampingi",
+        "isi": "Dimulai dari lingkup terbatas, diperbaiki, lalu diperluas."
+      }
+    ]
+  },
+  "kontak": {
+    "judul": "Mari bahas aplikasi Anda",
+    "paragraf": "Ceritakan alur kerja dan fitur yang paling Anda butuhkan. Dari sana kita tentukan versi pertamanya.",
+    "whatsapp": "081292910185",
+    "email": "mochwawankurnia@gmail.com",
+    "lokasi": "Bandung, Indonesia"
+  },
+  "tambahan": [
+    {
+      "tampil": false,
+      "judul": "Contoh bagian baru",
+      "teks_menu": "",
+      "letak": "karya",
+      "tata_letak": "kartu",
+      "latar": "putih",
+      "paragraf": "Bagian contoh ini tersembunyi. Ubah isinya, lalu nyalakan Tampil.",
+      "gambar": "",
+      "teks_tombol": "",
+      "link_tombol": "",
+      "item": [
+        {
+          "judul": "Item pertama",
+          "isi": "Penjelasan singkat",
+          "gambar": "",
+          "link": ""
+        },
+        {
+          "judul": "Item kedua",
+          "isi": "Penjelasan singkat",
+          "gambar": "",
+          "link": ""
+        },
+        {
+          "judul": "Item ketiga",
+          "isi": "Penjelasan singkat",
+          "gambar": "",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}
