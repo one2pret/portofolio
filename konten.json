@@ -50,8 +50,8 @@
         "Android: aplikasi pelanggan dengan Flutter, tahap beta"
       ],
       "teknologi": "Next.js, TypeScript, MySQL, Flutter",
-      "visual": "gambar",
       "gambar": "/gambar/toko-katalog.jpg",
+      "visual": "gambar",
       "keterangan": "Katalog di onetone-store.id, diambil 22 Desember 2026.",
       "tata_letak": "otomatis"
     },
@@ -69,7 +69,6 @@
       ],
       "teknologi": "Odoo 12 dan 18, Python, PostgreSQL. Nama klien disamarkan.",
       "visual": "alur-produksi",
-      "gambar": "",
       "keterangan": "Gambaran alur yang disederhanakan.",
       "tata_letak": "otomatis"
     },
@@ -87,7 +86,6 @@
       ],
       "teknologi": "Kotlin, Jetpack Compose, Room. Bukan alat medis dan tidak menggantikan petunjuk dokter.",
       "visual": "ingat-obat",
-      "gambar": "",
       "keterangan": "Ilustrasi dari desain aplikasi, dengan data contoh.",
       "tata_letak": "otomatis"
     },
@@ -105,15 +103,38 @@
       ],
       "teknologi": "Flutter, Supabase, PowerSync",
       "visual": "fnb-pos",
-      "gambar": "",
       "keterangan": "Ilustrasi dari desain aplikasi, dengan data contoh.",
       "tata_letak": "otomatis"
+    }
+  ],
+  "tambahan": [
+    {
+      "tampil": false,
+      "judul": "Contoh bagian baru",
+      "letak": "karya",
+      "tata_letak": "kartu",
+      "latar": "putih",
+      "paragraf": "Bagian contoh ini tersembunyi. Ubah isinya, lalu nyalakan Tampil.",
+      "item": [
+        {
+          "judul": "Item pertama",
+          "isi": "Penjelasan singkat"
+        },
+        {
+          "judul": "Item kedua",
+          "isi": "Penjelasan singkat"
+        },
+        {
+          "judul": "Item ketiga",
+          "isi": "Penjelasan singkat"
+        }
+      ]
     }
   ],
   "kecocokan": {
     "teks_menu": "Untuk apotek",
     "judul": "Yang bisa dipakai untuk aplikasi apotek",
-    "paragraf": "Sebagian besar alur belanja sudah pernah saya bangun. Resep dan konsultasi perlu dirancang dari awal bersama apoteker Anda.",
+    "paragraf": "Sebagian besar alur belanja sudah pernah saya bangun.",
     "baris": [
       {
         "fitur": "Promosi",
@@ -186,39 +207,5 @@
     "whatsapp": "081292910185",
     "email": "mochwawankurnia@gmail.com",
     "lokasi": "Bandung, Indonesia"
-  },
-  "tambahan": [
-    {
-      "tampil": false,
-      "judul": "Contoh bagian baru",
-      "teks_menu": "",
-      "letak": "karya",
-      "tata_letak": "kartu",
-      "latar": "putih",
-      "paragraf": "Bagian contoh ini tersembunyi. Ubah isinya, lalu nyalakan Tampil.",
-      "gambar": "",
-      "teks_tombol": "",
-      "link_tombol": "",
-      "item": [
-        {
-          "judul": "Item pertama",
-          "isi": "Penjelasan singkat",
-          "gambar": "",
-          "link": ""
-        },
-        {
-          "judul": "Item kedua",
-          "isi": "Penjelasan singkat",
-          "gambar": "",
-          "link": ""
-        },
-        {
-          "judul": "Item ketiga",
-          "isi": "Penjelasan singkat",
-          "gambar": "",
-          "link": ""
-        }
-      ]
-    }
-  ]
+  }
 }
